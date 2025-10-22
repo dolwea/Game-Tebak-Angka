@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Tebak Angka</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Game Tebak Angka 🎲</h1>
+
+        <div class="section-input">
+            <h2>Atur Batas Angka</h2>
+            <label for="startRange">Angka Awal:</label>
+            <input type="number" id="startRange" value="1" min="0">
+            <label for="endRange">Angka Akhir:</label>
+            <input type="number" id="endRange" value="100" min="1">
+            <button id="startGameBtn">Mulai Game</button>
+        </div>
+
+        <hr>
+
+        <div class="section-game" style="display: none;">
+            <h2>Tebak Angka!</h2>
+            <p>Aku sudah memilih angka rahasia antara <span id="minDisplay"></span> dan <span id="maxDisplay"></span>.</p>
+            
+            <label for="guessInput">Tebakan mu: </label>
+            <input type="number" id="guessInput" min="1" disabled>
+            <button id="checkGuessBtn" disabled>Cek Tebakan</button>
+
+            <p class="message" id="message"></p>
+            <p class="score">Skor: <span id="scoreDisplay">0</span></p>
+
+            <button id="resetGameBtn" class="reset-btn">Reset Game</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
